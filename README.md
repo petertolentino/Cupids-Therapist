@@ -36,7 +36,6 @@ Cupids-Therapist/
    ```bash
    pip install -r requirements.txt
    ```
-   *(If you haven't generated a `requirements.txt` yet, install your packages directly or run `pip freeze > requirements.txt`.)*
 
 3. Configure environment variables:
    Create a `.env` file in the root directory and add any required keys:
