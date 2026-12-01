@@ -63,6 +63,3 @@ python app.py
 - **Peter Tolentino** ([@petertolentino](https://github.com/petertolentino))
 - **Alejandro Hernandez** ([@Alex060205](https://github.com/Alex060205))
 - **Madison Levy** ([@mpleafy](https://github.com/mpleafy))
-
-## License
-
